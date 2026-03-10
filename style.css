@@ -1,0 +1,60 @@
+body{
+font-family:Arial;
+margin:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#1652f0;
+color:white;
+}
+
+ul{
+display:flex;
+list-style:none;
+}
+
+ul li{
+margin:0 15px;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+background:#f5f7fa;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.start{
+padding:12px 20px;
+background:#1652f0;
+color:white;
+border:none;
+}
+
+.market{
+padding:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:left;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
